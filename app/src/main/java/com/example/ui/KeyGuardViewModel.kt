@@ -16,6 +16,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -39,10 +40,10 @@ class KeyGuardViewModel(
     }
 
     val uiState: StateFlow<KeyGuardUiState> = combine(
-        repository.totpAccounts,
-        repository.passwordEntries,
-        repository.identityNotes,
-        repository.preferences,
+        repository.totpAccounts.onStart { emit(emptyList()) },
+        repository.passwordEntries.onStart { emit(emptyList()) },
+        repository.identityNotes.onStart { emit(emptyList()) },
+        repository.preferences.onStart { emit(KeyGuardPreferences()) },
         tickerFlow,
         localState,
     ) { values ->

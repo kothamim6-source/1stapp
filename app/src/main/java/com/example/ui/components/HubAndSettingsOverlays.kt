@@ -8,6 +8,7 @@ import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -29,12 +30,12 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.HelpOutline
 import androidx.compose.material.icons.filled.Badge
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContactPhone
 import androidx.compose.material.icons.filled.DeleteOutline
-import androidx.compose.material.icons.filled.HelpOutline
 import androidx.compose.material.icons.filled.Key
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.Lock
@@ -59,6 +60,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalInspectionMode
 import androidx.compose.ui.platform.testTag
@@ -149,26 +151,23 @@ fun QuickHubOverlay(
         exit = fadeOut() + scaleOut(targetScale = 0.94f),
     ) {
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color.Black.copy(alpha = 0.56f))
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null,
-                    onClick = onDismiss,
-                )
-                .padding(horizontal = 16.dp, vertical = 24.dp),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.TopEnd,
         ) {
-            Surface(
+            Box(
                 modifier = Modifier
-                    .padding(top = 52.dp)
-                    .widthIn(min = 290.dp, max = 350.dp)
+                    .fillMaxSize()
+                    .background(Color.Black.copy(alpha = 0.56f))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null,
-                        onClick = {},
-                    )
+                        onClick = onDismiss,
+                    ),
+            )
+            Surface(
+                modifier = Modifier
+                    .padding(top = 76.dp, start = 16.dp, end = 16.dp, bottom = 24.dp)
+                    .widthIn(min = 290.dp, max = 350.dp)
                     .testTag("quick_hub_card"),
                 shape = RoundedCornerShape(24.dp),
                 color = SlateHubCard.copy(alpha = 0.97f),
@@ -403,27 +402,24 @@ fun SettingsMenuOverlay(
         exit = fadeOut() + scaleOut(targetScale = 0.94f),
     ) {
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(Color.Black.copy(alpha = 0.56f))
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null,
-                    onClick = onDismiss,
-                )
-                .padding(horizontal = 16.dp, vertical = 24.dp),
+            modifier = Modifier.fillMaxSize(),
             contentAlignment = Alignment.TopEnd,
         ) {
-            Surface(
+            Box(
                 modifier = Modifier
-                    .padding(top = 52.dp)
-                    .widthIn(min = 290.dp, max = 350.dp)
-                    .heightIn(max = 560.dp)
+                    .fillMaxSize()
+                    .background(Color.Black.copy(alpha = 0.56f))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null,
-                        onClick = {},
-                    )
+                        onClick = onDismiss,
+                    ),
+            )
+            Surface(
+                modifier = Modifier
+                    .padding(top = 76.dp, start = 16.dp, end = 16.dp, bottom = 24.dp)
+                    .widthIn(min = 290.dp, max = 350.dp)
+                    .heightIn(max = 560.dp)
                     .testTag("settings_menu_card"),
                 shape = RoundedCornerShape(24.dp),
                 color = SlateHubCard.copy(alpha = 0.98f),
@@ -552,7 +548,7 @@ fun SettingsMenuOverlay(
 
                         SettingsActionRow(
                             label = stringResource(R.string.settings_help_support),
-                            icon = Icons.Default.HelpOutline,
+                            icon = Icons.AutoMirrored.Filled.HelpOutline,
                             tint = CrimsonRose,
                             textColor = TextLightPrimary,
                             testTag = "settings_row_help",

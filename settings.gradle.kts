@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "KeyGuard"
+rootProject.name = "19-20 auto"
 
 include(":app")

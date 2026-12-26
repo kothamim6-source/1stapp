@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">KeyGuard</string>
+    <string name="app_name">19-20 auto</string>
     <string name="pro_badge">PRO</string>
     <string name="live_totp_badge">LIVE TOTP</string>
     <string name="vault_badge">LOCAL VAULT</string>
@@ -15,7 +15,7 @@
     <string name="cd_toggle_visibility">Toggle secret visibility</string>
     <string name="cd_back">Go back</string>
 
-    <string name="hub_title">KeyGuard</string>
+    <string name="hub_title">19-20 auto</string>
     <string name="hub_quick_2fa">Quick 2FA Live</string>
     <string name="hub_uid_token">UID / Token</string>
     <string name="hub_passwords">Password</string>

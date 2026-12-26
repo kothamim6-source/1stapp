@@ -78,6 +78,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
@@ -1069,6 +1070,28 @@ private fun EmptyVaultView(
                     Text("Open Quick Tools Hub", color = AmberGold)
                 }
             }
+        }
+    }
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFF0D111A)
+@Composable
+private fun EmptyVaultPreview() {
+    com.example.ui.theme.KeyGuardTheme {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(ObsidianBg)
+                .padding(16.dp),
+        ) {
+            EmptyVaultView(
+                isFiltered = false,
+                isLight = false,
+                onOpenTotp = {},
+                onOpenPassword = {},
+                onOpenHub = {},
+                modifier = Modifier.fillMaxSize(),
+            )
         }
     }
 }

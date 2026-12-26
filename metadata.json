@@ -1,5 +1,5 @@
 {
-  "name": "KeyGuard",
+  "name": "19-20 auto",
   "description": "Personal 2FA TOTP authenticator, password generator, and local security vault.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
