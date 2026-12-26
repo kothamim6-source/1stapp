@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">KeyGuard</string>
+    <string name="pro_badge">PRO</string>
+    <string name="live_totp_badge">LIVE TOTP</string>
+    <string name="vault_badge">LOCAL VAULT</string>
+    <string name="generator_badge">GENERATOR</string>
+    <string name="identity_badge">IDENTITY</string>
+    <string name="guide_badge">SECURITY GUIDE</string>
+
+    <string name="cd_app_logo">KeyGuard security shield icon</string>
+    <string name="cd_open_hub">Open Quick Security Hub</string>
+    <string name="cd_close_dialog">Close modal</string>
+    <string name="cd_copy_value">Copy value to clipboard</string>
+    <string name="cd_delete_item">Delete entry</string>
+    <string name="cd_toggle_visibility">Toggle secret visibility</string>
+    <string name="cd_back">Go back</string>
+
+    <string name="hub_title">KeyGuard</string>
+    <string name="hub_quick_2fa">Quick 2FA Live</string>
+    <string name="hub_uid_token">UID / Token</string>
+    <string name="hub_passwords">Password</string>
+    <string name="hub_2fa_keys">2FA Keys</string>
+    <string name="hub_contact_set">Contact Note</string>
+    <string name="hub_name_set">Name &amp; Alias</string>
+    <string name="hub_reload">Sync Timers</string>
+    <string name="hub_settings">Settings</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_back_menu">Back to Menu</string>
+    <string name="settings_2fa_otp">2FA OTP Authenticator</string>
+    <string name="settings_token_gen">UID &amp; Secret Key Gen</string>
+    <string name="settings_name_set">Name &amp; Alias Set</string>
+    <string name="settings_password_gen">Password Generator &amp; Vault</string>
+    <string name="settings_contact_notes">Contact &amp; Recovery Notes</string>
+    <string name="settings_mask_secrets">Mask Saved Secrets</string>
+    <string name="settings_light_workspace">Light Backdrop Mode</string>
+    <string name="settings_help_support">Help &amp; Security Guide</string>
+    <string name="settings_all_clear">All Clear &amp; Reset</string>
+
+    <string name="totp_title">2FA Authenticator</string>
+    <string name="totp_subtitle">Paste your Base32 secret key to generate live 6-digit codes</string>
+    <string name="totp_waiting">Waiting for secret key…</string>
+    <string name="totp_hint">Paste 2FA Secret Key or otpauth:// URI…</string>
+    <string name="totp_label_hint">Account label (e.g. GitHub, Google)</string>
+    <string name="totp_paste_key">Paste Key</string>
+    <string name="totp_copy_otp">Copy OTP</string>
+    <string name="totp_save_vault">Save to Vault</string>
+    <string name="totp_invalid_key">Invalid Base32 secret key</string>
+
+    <string name="pwd_title">Password Vault</string>
+    <string name="pwd_subtitle">Generate strong cryptographic passwords and store them locally</string>
+    <string name="pwd_generate">Generate</string>
+    <string name="pwd_copy">Copy</string>
+    <string name="pwd_save">Save Entry</string>
+    <string name="pwd_service_hint">Service or app name (e.g. Gmail)</string>
+    <string name="pwd_username_hint">Username or email</string>
+
+    <string name="token_title">UID &amp; Token Studio</string>
+    <string name="token_subtitle">Generate RFC 4122 UUIDs, Base32 2FA keys, and 256-bit hex tokens</string>
+
+    <string name="identity_title">Name &amp; Contact Notes</string>
+    <string name="identity_subtitle">Save personal display names, aliases, and recovery contact notes</string>
+
+    <string name="reset_title">All Clear &amp; Reset</string>
+    <string name="reset_message">This will permanently erase all saved 2FA keys, passwords, identity notes, and preferences on this device.</string>
+    <string name="reset_confirm">Clear Everything</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="clear">Clear</string>
+    <string name="save">Save</string>
+</resources>
